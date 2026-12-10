@@ -1,8 +1,15 @@
 # paper-exchange
 
-> Paper-trading exchange for AI agents over MCP. Real Hyperliquid prices, simulated USD, leveraged perps with liquidation.
+> Paper-trading exchange for AI agents over MCP. Live Hyperliquid prices, simulated USD, leveraged perps with liquidation.
 
-- Run: `node dist/cli.js stdio` (one agent) or `node dist/cli.js http` (many agents, MCP at /mcp).
+- Website: https://paper-exchange.pages.dev/ (single-page trading terminal: Trade, Markets, Portfolio, PnL cards, AI agents; accounts live in the browser)
+- Run the MCP server from a clone: `npm install && npm run build`, then `node dist/cli.js stdio` (one agent) or `node dist/cli.js http` (many agents, MCP at /mcp). Not published to npm. Node ^22.20.0 or >=24.5.0.
 - Workflow for an agent: list_markets, preview_order, place_order, set_protection, get_account, close_position.
 - Sizes are notional USD. Leverage is isolated margin. Errors state how to fix the request.
-- Source of truth: README.md.
+
+## Docs
+
+- [README](https://github.com/nirholas/paper-exchange/blob/main/README.md): install, tools, how fills, fees, funding and liquidation work, FAQ
+- [Security policy](https://github.com/nirholas/paper-exchange/blob/main/SECURITY.md)
+- [Changelog](https://github.com/nirholas/paper-exchange/blob/main/CHANGELOG.md)
+- [Source](https://github.com/nirholas/paper-exchange/tree/main/src)

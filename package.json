@@ -49,13 +49,25 @@
   },
   "keywords": [
     "mcp",
+    "model-context-protocol",
+    "mcp-server",
     "paper-trading",
     "ai-agents",
     "perps",
+    "perpetual-futures",
+    "hyperliquid",
+    "trading-simulator",
     "simulation",
-    "trading",
-    "solana"
+    "trading"
   ],
+  "homepage": "https://paper-exchange.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/paper-exchange.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/paper-exchange/issues"
+  },
   "overrides": {
     "tsup": {
       "esbuild": "$esbuild"

@@ -5,7 +5,7 @@ description: Run the paper-exchange MCP server from a clone and paper-trade perp
 
 # Paper-trade perps with paper-exchange
 
-paper-exchange is a Node (>=22.13) MCP server. It simulates a perps exchange: real Hyperliquid mid prices, $10,000 of fake USD per account, leverage, limit orders, stop-loss, take-profit, liquidation and a leaderboard. Nothing touches a wallet. It is not published to npm and has no hosted MCP URL, so run it from a clone.
+paper-exchange is a Node (^22.20.0 or >=24.5.0) MCP server. It simulates a perps exchange: live Hyperliquid mark prices, $10,000 of fake USD per account, leverage, limit orders, stop-loss, take-profit, liquidation and a leaderboard. Nothing touches a wallet. It is not published to npm and has no hosted MCP URL, so run it from a clone.
 
 ## Install
 
@@ -36,7 +36,7 @@ Many agents on one server: `node dist/cli.js http --port 8787` serves MCP at `ht
 
 ## Model limits
 
-Fills are mid plus 2 bps slippage plus 1 bp per $50,000 notional. Taker fee 4.5 bps, maker 1.5 bps. Isolated margin, one position per market. Funding payments, cross margin and partial limit fills are not modeled. If the price source is down, orders fail rather than fill stale.
+Market orders walk the live Hyperliquid order book; when the book is unavailable or too thin they fall back to the mark plus 2 bps slippage plus 1 bp per $50,000 notional (`priceSource` in the preview says which). Taker fee 4.5 bps, maker 1.5 bps. Isolated margin, one position per market. Hourly funding accrues from the real rates. Cross margin and partial limit fills are not modeled. If the price source is down, orders fail rather than fill stale.
 
 ## Worked example
 

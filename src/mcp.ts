@@ -8,7 +8,7 @@ export const SERVER_INFO = { name: 'paper-exchange', version: '0.1.0' };
 
 const INSTRUCTIONS = `Paper-trading exchange: real market prices, simulated money. Nothing here touches a real wallet or real funds.
 Workflow: list_markets / get_price to look, preview_order to see exact fill, fee, margin and liquidation price, place_order to trade, get_account to review, set_protection for stop-loss / take-profit, close_position to exit.
-Leverage is isolated margin per position. Positions liquidate automatically when mark price reaches the liquidation price. Prices are live mid prices; fills include slippage and size impact. Money is USD.`;
+Leverage is isolated margin per position. Positions liquidate automatically when mark price reaches the liquidation price. Prices are live Hyperliquid mark prices; market orders walk the live order book and fall back to a slippage and size-impact model. Money is USD.`;
 
 const text = (value: unknown) => ({ content: [{ type: 'text' as const, text: JSON.stringify(value, null, 2) }] });
 const failure = (message: string) => ({ isError: true as const, content: [{ type: 'text' as const, text: message }] });
@@ -68,7 +68,7 @@ export function createMcpServer({ exchange, account, allowSignup }: McpContext):
   }));
 
   server.registerTool('get_price', {
-    description: 'Current mid price of one market.',
+    description: 'Current mark price of one market.',
     inputSchema: { market: z.string() },
     annotations: readOnly,
   }, ({ market }) => run(async () => ({ market: market.toUpperCase(), price: await exchange.price(market) })));

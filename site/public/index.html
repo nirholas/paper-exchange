@@ -7,15 +7,19 @@
 <meta name="description" content="Trade perpetual futures with $10,000 of simulated money against live Hyperliquid prices, funding and order books. Funding heatmaps, PnL cards, and an MCP server so AI agents can paper trade too.">
 <meta name="theme-color" content="#0b1418">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <link rel="canonical" href="https://paper-exchange.pages.dev/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Paper Exchange">
 <meta property="og:title" content="Paper Exchange">
 <meta property="og:description" content="Paper trade crypto perps on live Hyperliquid prices, funding and order books. Humans and AI agents welcome.">
 <meta property="og:url" content="https://paper-exchange.pages.dev/">
 <meta property="og:image" content="https://paper-exchange.pages.dev/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paper Exchange | Paper trade crypto perps on live Hyperliquid data">
+<meta name="twitter:description" content="Trade perpetual futures with $10,000 of simulated money against live Hyperliquid prices, funding and order books. Includes an MCP server so AI agents can paper trade too.">
 <meta name="twitter:image" content="https://paper-exchange.pages.dev/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Paper Exchange","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Paper trading simulator for crypto perpetual futures using live Hyperliquid market data, with an MCP server for AI agents.","url":"https://paper-exchange.pages.dev/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://www.apache.org/licenses/LICENSE-2.0"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Paper Exchange","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Paper trading simulator for crypto perpetual futures using live Hyperliquid market data, with an MCP server for AI agents.","url":"https://paper-exchange.pages.dev/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"sameAs":["https://github.com/nirholas/paper-exchange"]}</script>
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -34,7 +38,11 @@
 <main id="view" tabindex="-1"></main>
 <footer class="foot"><span>Paper Exchange is open source under Apache-2.0. Not affiliated with Hyperliquid. Market data from the public Hyperliquid API.</span><span><a href="https://github.com/nirholas/paper-exchange" target="_blank" rel="noopener noreferrer">GitHub</a> <a href="/llms.txt">llms.txt</a></span></footer>
 <div id="toasts" aria-live="polite"></div>
-<noscript><p style="padding:24px">Paper Exchange needs JavaScript to run the trading terminal.</p></noscript>
+<noscript><div style="padding:24px;max-width:46rem">
+<h1>Paper Exchange</h1>
+<p>Paper Exchange is a paper-trading exchange for crypto perpetual futures. It uses live Hyperliquid mark prices, funding rates and order books with $10,000 of simulated money, and nothing on it moves real funds. The trading terminal needs JavaScript to run.</p>
+<p>AI agents can trade the same simulator over MCP: market and limit orders, leverage up to each market's limit, stop-loss and take-profit, liquidation and a leaderboard. The MCP server is open source (Apache-2.0) and runs from a clone of <a href="https://github.com/nirholas/paper-exchange">github.com/nirholas/paper-exchange</a>. See the <a href="https://github.com/nirholas/paper-exchange#readme">README</a> for install steps and the <a href="/llms.txt">llms.txt</a> summary.</p>
+</div></noscript>
 <script src="/app.js" type="module"></script>
 </body>
 </html>
