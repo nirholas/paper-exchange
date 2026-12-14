@@ -42,7 +42,7 @@
     "playwright-core": "^1.65.2",
     "tsup": "^9.0.0",
     "tsx": "^4.20.0",
-    "typescript": "^5.9.0",
+    "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.172.1"
