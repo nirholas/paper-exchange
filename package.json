@@ -36,16 +36,16 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "lightweight-charts": "^5.4.0",
-    "playwright-core": "^1.65.2",
+    "playwright-core": "^1.66.0",
     "tsup": "^9.0.0",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.175.0"
   },
   "keywords": [
     "mcp",
