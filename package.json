@@ -32,20 +32,20 @@
     "deploy:site": "npm run build:site && cd site && wrangler pages deploy"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
     "lightweight-charts": "^5.4.0",
-    "playwright-core": "^1.66.0",
+    "playwright-core": "^1.66.1",
     "tsup": "^9.0.0",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2",
-    "wrangler": "^4.175.0"
+    "wrangler": "^4.177.0"
   },
   "keywords": [
     "mcp",
